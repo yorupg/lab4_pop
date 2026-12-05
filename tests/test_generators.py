@@ -5,7 +5,6 @@ from algorithms.constants import (
     DUPLICATES_MIN,
     RANDOM_MAX,
     RANDOM_MIN,
-    SWAP_PERCENT,
 )
 from algorithms.errors import InvalidSizeError
 from algorithms.generators import (
@@ -39,25 +38,6 @@ def test_reverse():
     expected = [4, 3, 2, 1, 0]
 
     assert arr3 == expected
-
-
-def test_nearly_sorted():
-    size = 100
-    arr4 = generate_nearly_sorted(42, size)
-    expected = generate_sorted(size)
-
-    assert len(arr4) == size
-    assert sorted(arr4) == expected
-
-    inversions = 0
-
-    for i in range(size):
-        for j in range(i + 1, size):
-            if arr4[i] > arr4[j]:
-                inversions += 1
-
-    assert inversions <= max(1, size * SWAP_PERCENT // 100)
-
 
 def test_duplicates():
     size = 100

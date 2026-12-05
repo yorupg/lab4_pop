@@ -272,7 +272,7 @@ lab4/
 | `test_power.py` | 19 |
 | `test_sorting.py` | 17 |
 | `test_queue.py` | 11 |
-| `test_generators.py` | 11 |
+| `test_generators.py` | 10 |
 | `test_benchmark.py` | 3 |
 | `test_quickselect.py` | 11 |
 | **Всего** | **72** |
@@ -288,7 +288,7 @@ pytest
 Результат:
 
 ```text
-72 passed
+71 passed
 ```
 
 ## Проверка качества кода
